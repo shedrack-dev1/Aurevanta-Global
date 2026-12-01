@@ -44,3 +44,75 @@ p {
     margin-top: 15px;
 }
 
+/* 5. WEBSITE HEADER */
+
+.site-header {
+    background-color: var(--navy);
+    padding: 20px 5%;
+    border-bottom: 3px solid var(--gold);
+}
+
+/* 6. HEADER CONTAINER */
+
+.site-header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* 7. AUREVANTA LOGO TEXT */
+
+.logo {
+    color: var(--white);
+    text-decoration: none;
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    display: block;
+    color: var(--gold);
+    font-size: 11px;
+    letter-spacing: 5px;
+}
+
+/* 8. NAVIGATION LINKS */
+
+.main-navigation {
+    display: flex;
+    gap: 25px;
+}
+
+.main-navigation a {
+    color: var(--white);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.main-navigation a:hover {
+    color: var(--gold);
+}
+
+/* 9. MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    .site-header .container {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .main-navigation {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+}
+
+
