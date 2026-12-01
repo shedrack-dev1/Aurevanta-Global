@@ -1,1 +1,46 @@
 
+/* AUREVANTA GLOBAL - MAIN STYLESHEET */
+
+/* 1. Brand colours */
+
+:root {
+    --navy: #142D4E;
+    --gold: #C9A96E;
+    --ivory: #F7F5EF;
+    --charcoal: #293543;
+    --white: #FFFFFF;
+}
+
+/* 2. Basic page settings */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--ivory);
+    color: var(--charcoal);
+    line-height: 1.6;
+}
+
+/* 3. Main heading */
+
+h1 {
+    color: var(--navy);
+    font-size: 42px;
+    text-align: center;
+    margin-top: 80px;
+}
+
+/* 4. Tagline */
+
+p {
+    text-align: center;
+    color: var(--gold);
+    font-size: 20px;
+    margin-top: 15px;
+}
+
