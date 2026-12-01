@@ -115,4 +115,120 @@ p {
 
 }
 
+/* =================================
+   ABOUT US PAGE
+================================= */
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* ABOUT HERO */
+
+.about-hero {
+    background-color: var(--navy);
+    color: var(--white);
+    padding: 110px 0;
+    text-align: center;
+}
+
+.section-label {
+    color: var(--gold);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.about-hero h1 {
+    color: var(--white);
+    font-size: 48px;
+    max-width: 850px;
+    margin: 0 auto;
+    line-height: 1.2;
+}
+
+.hero-description {
+    color: var(--white);
+    font-size: 18px;
+    max-width: 700px;
+    margin: 25px auto 0;
+    line-height: 1.8;
+}
+
+/* ABOUT STORY */
+
+.about-story {
+    padding: 90px 0;
+    background-color: var(--ivory);
+    text-align: center;
+}
+
+.about-story h2,
+.mission-section h2,
+.vision-section h2 {
+    color: var(--navy);
+    font-size: 34px;
+    margin-bottom: 25px;
+}
+
+.about-story p,
+.mission-section p,
+.vision-section p {
+    max-width: 850px;
+    margin: 0 auto;
+    font-size: 17px;
+    line-height: 1.9;
+    color: var(--charcoal);
+}
+
+/* MISSION */
+
+.mission-section {
+    padding: 85px 0;
+    background-color: var(--white);
+    text-align: center;
+    border-top: 1px solid #e5e1d8;
+}
+
+/* VISION */
+
+.vision-section {
+    padding: 85px 0;
+    background-color: #F0EDE5;
+    text-align: center;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    .about-hero {
+        padding: 75px 0;
+    }
+
+    .about-hero h1 {
+        font-size: 34px;
+    }
+
+    .hero-description {
+        font-size: 16px;
+    }
+
+    .about-story,
+    .mission-section,
+    .vision-section {
+        padding: 60px 0;
+    }
+
+    .about-story h2,
+    .mission-section h2,
+    .vision-section h2 {
+        font-size: 28px;
+    }
+
+}
+
 
