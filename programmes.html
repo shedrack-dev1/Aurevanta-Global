@@ -1,1 +1,526 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Programmes | Aurevanta Global</title>
+    <link rel="stylesheet" href="css/style.css?v=20">
+
+    <style>
+        .programmes-hero {
+            background: linear-gradient(135deg, #142D4E, #203F64);
+            color: #F7F5EF;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .programmes-hero h1 {
+            color: #F7F5EF !important;
+            font-family: Georgia, serif;
+            font-size: clamp(38px, 6vw, 58px);
+            margin-bottom: 18px;
+        }
+
+        .programmes-hero p {
+            max-width: 780px;
+            margin: auto;
+            color: #F7F5EF;
+            font-size: 18px;
+            line-height: 1.8;
+        }
+
+        .programmes-section {
+            padding: 75px 20px;
+        }
+
+        .programmes-section.alt {
+            background: #F7F5EF;
+        }
+
+        .programmes-container {
+            max-width: 1150px;
+            margin: auto;
+        }
+
+        .programmes-intro {
+            max-width: 850px;
+            margin: auto;
+            text-align: center;
+            color: #596575;
+            line-height: 1.9;
+            font-size: 16px;
+        }
+
+        .programmes-heading {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .programmes-heading h2 {
+            font-family: Georgia, serif;
+            font-size: clamp(29px, 4vw, 40px);
+            color: #142D4E;
+            margin-bottom: 15px;
+        }
+
+        .programmes-gold-line {
+            height: 3px;
+            width: 65px;
+            background: #C9A96E;
+            margin: 18px auto;
+        }
+
+        .programme-card {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0;
+            background: #FFFFFF;
+            border-radius: 10px;
+            overflow: hidden;
+            margin-bottom: 38px;
+            box-shadow: 0 8px 28px rgba(20, 45, 78, 0.08);
+        }
+
+        .programme-card.reverse .programme-image {
+            order: 2;
+        }
+
+        .programme-image {
+            min-height: 340px;
+            background: #E8E5DD;
+        }
+
+        .programme-image img {
+            width: 100%;
+            height: 100%;
+            min-height: 340px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .programme-content {
+            padding: 40px;
+            align-self: center;
+        }
+
+        .programme-number {
+            color: #B08A4A;
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .programme-content h3 {
+            color: #142D4E;
+            font-family: Georgia, serif;
+            font-size: 29px;
+            margin: 12px 0 18px;
+        }
+
+        .programme-content p {
+            color: #596575;
+            line-height: 1.85;
+            margin-bottom: 18px;
+        }
+
+        .programme-content h4 {
+            color: #142D4E;
+            margin: 22px 0 12px;
+            font-size: 16px;
+        }
+
+        .programme-content ul {
+            padding-left: 20px;
+            color: #596575;
+            line-height: 1.9;
+        }
+
+        .programme-focus {
+            background: #F7F5EF;
+            border-left: 3px solid #C9A96E;
+            padding: 15px 18px;
+            margin-top: 22px;
+            color: #465365;
+            line-height: 1.7;
+            font-size: 14px;
+        }
+
+        .programme-principles {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 22px;
+            margin-top: 40px;
+        }
+
+        .principle-card {
+            background: #FFFFFF;
+            border: 1px solid #E8E5DD;
+            padding: 27px;
+            border-radius: 8px;
+        }
+
+        .principle-card h3 {
+            font-family: Georgia, serif;
+            color: #142D4E;
+            font-size: 21px;
+            margin-bottom: 12px;
+        }
+
+        .principle-card p {
+            color: #596575;
+            line-height: 1.8;
+            font-size: 14px;
+        }
+
+        .programme-notice {
+            background: #F7F5EF;
+            border-left: 4px solid #C9A96E;
+            padding: 23px 26px;
+            margin-top: 45px;
+            color: #465365;
+            line-height: 1.8;
+        }
+
+        .programmes-cta {
+            background: #142D4E;
+            color: #F7F5EF;
+            padding: 75px 20px;
+            text-align: center;
+        }
+
+        .programmes-cta h2 {
+            color: #F7F5EF;
+            font-family: Georgia, serif;
+            font-size: 35px;
+            margin-bottom: 18px;
+        }
+
+        .programmes-cta p {
+            max-width: 750px;
+            margin: auto;
+            line-height: 1.9;
+            color: #E8E5DD;
+        }
+
+        .programmes-cta a {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 13px 28px;
+            background: #C9A96E;
+            color: #142D4E;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 4px;
+        }
+
+        @media (max-width: 760px) {
+            .programme-card {
+                grid-template-columns: 1fr;
+            }
+
+            .programme-card.reverse .programme-image {
+                order: 0;
+            }
+
+            .programme-image,
+            .programme-image img {
+                min-height: 240px;
+            }
+
+            .programme-content {
+                padding: 28px 24px;
+            }
+
+            .programmes-hero {
+                padding: 75px 20px;
+            }
+
+            .programmes-section {
+                padding: 55px 17px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="site-header">
+    <div class="container">
+        <a href="index.html" class="logo">
+            <span class="logo-main">AUREVANTA</span>
+            <span class="logo-global">
+                <span class="logo-line"></span>
+                <span class="logo-global-text">GLOBAL</span>
+                <span class="logo-line"></span>
+            </span>
+        </a>
+
+        <nav class="main-navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="strategic-plan.html">Our Strategic Plan</a>
+            <a href="governance.html">Governance & Leadership</a>
+            <a href="programmes.html">Our Programmes</a>
+            <a href="grants.html">Grant Opportunities</a>
+            <a href="how-it-works.html">How It Works</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+
+    <section class="programmes-hero">
+        <h1>Our Programmes</h1>
+        <p>
+            Expanding Access. Empowering Potential.
+            Supporting Ideas That Shape the Future.
+        </p>
+    </section>
+
+    <section class="programmes-section">
+        <div class="programmes-container">
+            <div class="programmes-heading">
+                <h2>Where Opportunity Meets Potential</h2>
+                <div class="programmes-gold-line"></div>
+            </div>
+
+            <p class="programmes-intro">
+                Aurevanta Global is developing a portfolio of
+                programmes designed to address important areas
+                of human development and economic participation.
+                Through education, entrepreneurship, innovation
+                and community development, our ambition is to
+                connect individuals and communities with
+                opportunities that can support meaningful progress.
+            </p>
+        </div>
+    </section>
+
+    <section class="programmes-section alt">
+        <div class="programmes-container">
+
+            <article class="programme-card">
+                <div class="programme-image">
+                    <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1100&q=85"
+                         alt="University students celebrating educational achievement">
+                </div>
+
+                <div class="programme-content">
+                    <span class="programme-number">Programme 01</span>
+                    <h3>Education & Scholarship Support</h3>
+                    <p>
+                        We aim to expand access to educational
+                        opportunities by supporting learners,
+                        strengthening educational pathways and
+                        reducing barriers that prevent talented
+                        individuals from pursuing their ambitions.
+                    </p>
+
+                    <h4>Areas of Focus</h4>
+                    <ul>
+                        <li>Scholarship and educational assistance initiatives</li>
+                        <li>Access to learning resources and opportunities</li>
+                        <li>Academic development and skills advancement</li>
+                        <li>Educational partnerships and institutional collaboration</li>
+                    </ul>
+
+                    <div class="programme-focus">
+                        <strong>Intended beneficiaries:</strong>
+                        Students, learners, young people and individuals
+                        seeking to advance their education.
+                    </div>
+                </div>
+            </article>
+
+            <article class="programme-card reverse">
+                <div class="programme-image">
+                    <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1100&q=85"
+                         alt="Entrepreneurs collaborating on business development">
+                </div>
+
+                <div class="programme-content">
+                    <span class="programme-number">Programme 02</span>
+                    <h3>Entrepreneurship & Enterprise Development</h3>
+                    <p>
+                        We aim to support entrepreneurial ambition
+                        and enterprise development by helping
+                        individuals and emerging businesses access
+                        resources, knowledge and opportunities
+                        that can strengthen sustainable growth.
+                    </p>
+
+                    <h4>Areas of Focus</h4>
+                    <ul>
+                        <li>Small business development initiatives</li>
+                        <li>Entrepreneurship education and capacity building</li>
+                        <li>Business innovation and growth support</li>
+                        <li>Enterprise partnerships and mentorship opportunities</li>
+                    </ul>
+
+                    <div class="programme-focus">
+                        <strong>Intended beneficiaries:</strong>
+                        Aspiring entrepreneurs, emerging businesses,
+                        founders and small enterprise owners.
+                    </div>
+                </div>
+            </article>
+
+            <article class="programme-card">
+                <div class="programme-image">
+                    <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1100&q=85"
+                         alt="Technology professional working on an innovation project">
+                </div>
+
+                <div class="programme-content">
+                    <span class="programme-number">Programme 03</span>
+                    <h3>Innovation & Technology</h3>
+                    <p>
+                        We aim to encourage creative thinking,
+                        technological advancement and practical
+                        solutions to real-world challenges.
+                        Our focus is on supporting ideas with
+                        the potential to contribute to progress
+                        and improve lives.
+                    </p>
+
+                    <h4>Areas of Focus</h4>
+                    <ul>
+                        <li>Technology-driven solutions and innovation</li>
+                        <li>Research, development and creative projects</li>
+                        <li>Digital skills and technology education</li>
+                        <li>Innovation partnerships and knowledge exchange</li>
+                    </ul>
+
+                    <div class="programme-focus">
+                        <strong>Intended beneficiaries:</strong>
+                        Innovators, researchers, technology learners,
+                        creative thinkers and early-stage project teams.
+                    </div>
+                </div>
+            </article>
+
+            <article class="programme-card reverse">
+                <div class="programme-image">
+                    <img src="https://images.unsplash.com/photo-1531206715517-5c0ba140b2b8?auto=format&fit=crop&w=1100&q=85"
+                         alt="Community members working together on a development initiative">
+                </div>
+
+                <div class="programme-content">
+                    <span class="programme-number">Programme 04</span>
+                    <h3>Community Development & Social Impact</h3>
+                    <p>
+                        We aim to encourage sustainable community
+                        development by supporting initiatives that
+                        address local challenges, strengthen
+                        participation and create pathways towards
+                        more resilient communities.
+                    </p>
+
+                    <h4>Areas of Focus</h4>
+                    <ul>
+                        <li>Community-led development initiatives</li>
+                        <li>Youth and social empowerment projects</li>
+                        <li>Community capacity building and participation</li>
+                        <li>Partnerships addressing social challenges</li>
+                    </ul>
+
+                    <div class="programme-focus">
+                        <strong>Intended beneficiaries:</strong>
+                        Communities, local development groups,
+                        social-impact initiatives and underserved populations.
+                    </div>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <section class="programmes-section">
+        <div class="programmes-container">
+            <div class="programmes-heading">
+                <h2>Principles Behind Our Programmes</h2>
+                <div class="programmes-gold-line"></div>
+                <p class="programmes-intro">
+                    Our programme development is guided by
+                    principles intended to ensure that opportunity
+                    is pursued responsibly and inclusively.
+                </p>
+            </div>
+
+            <div class="programme-principles">
+                <div class="principle-card">
+                    <h3>Accessibility</h3>
+                    <p>
+                        Working towards opportunities that are
+                        accessible to people across different
+                        backgrounds and communities.
+                    </p>
+                </div>
+
+                <div class="principle-card">
+                    <h3>Fairness</h3>
+                    <p>
+                        Developing transparent criteria and
+                        consistent processes for future
+                        programme participation.
+                    </p>
+                </div>
+
+                <div class="principle-card">
+                    <h3>Accountability</h3>
+                    <p>
+                        Promoting responsible stewardship,
+                        ethical conduct and appropriate
+                        programme oversight.
+                    </p>
+                </div>
+
+                <div class="principle-card">
+                    <h3>Sustainable Impact</h3>
+                    <p>
+                        Prioritising initiatives designed
+                        to create meaningful and lasting
+                        positive outcomes.
+                    </p>
+                </div>
+            </div>
+
+            <div class="programme-notice">
+                <strong>Programme and funding status:</strong>
+                These are Aurevanta Global's planned programme
+                priorities. Individual grant schemes, funding
+                commitments, eligibility criteria and application
+                periods will be announced only after the relevant
+                funding, approvals and operational arrangements
+                have been formally confirmed. No application
+                window is being represented as open on this page.
+            </div>
+        </div>
+    </section>
+
+    <section class="programmes-cta">
+        <h2>Partnerships That Expand Possibilities</h2>
+        <p>
+            We welcome conversations with foundations,
+            philanthropic institutions, corporate partners
+            and organisations interested in supporting
+            responsible initiatives across our programme areas.
+        </p>
+        <a href="contact.html">Connect With Us</a>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <div class="container">
+        <p>&copy; 2026 Aurevanta Global. All Rights Reserved.</p>
+        <p>Opportunity, Made Accessible.</p>
+    </div>
+</footer>
+
+</body>
+</html>
+
