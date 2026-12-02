@@ -449,6 +449,140 @@ p {
 
 }
 
+/* ==================================
+   AUREVANTA GLOBAL CONTACT PAGE
+================================== */
+
+.contact-hero {
+    background-color: var(--ivory);
+    text-align: center;
+    padding: 90px 25px 65px;
+}
+
+.contact-hero .section-label {
+    color: var(--gold);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+.contact-hero h1 {
+    color: var(--navy);
+    font-size: 42px;
+    margin: 20px auto;
+    max-width: 750px;
+}
+
+.contact-hero p {
+    color: var(--charcoal);
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.contact-section {
+    padding: 50px 25px 80px;
+    background-color: var(--white);
+}
+
+.contact-content {
+    max-width: 1150px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.contact-card {
+    background-color: var(--ivory);
+    padding: 35px 28px;
+    border-top: 4px solid var(--gold);
+    border-radius: 5px;
+    box-shadow: 0 5px 20px rgba(20, 45, 78, 0.07);
+}
+
+.contact-card h2 {
+    color: var(--navy);
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.contact-card p {
+    color: var(--charcoal);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.contact-notice {
+    background-color: var(--navy);
+    text-align: center;
+    padding: 60px 25px;
+}
+
+.contact-notice h2 {
+    color: var(--gold);
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.contact-notice p {
+    color: var(--white);
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.site-footer {
+    background-color: #10243D;
+    padding: 25px;
+    text-align: center;
+    border-top: 2px solid var(--gold);
+}
+
+.site-footer p {
+    color: var(--white);
+    font-size: 13px;
+    margin: 7px 0;
+}
+
+
+/* CONTACT PAGE MOBILE DESIGN */
+
+@media (max-width: 768px) {
+
+    .contact-hero {
+        padding: 65px 20px 45px;
+    }
+
+    .contact-hero h1 {
+        font-size: 32px;
+    }
+
+    .contact-hero p {
+        font-size: 15px;
+    }
+
+    .contact-content {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .contact-card {
+        padding: 28px 22px;
+    }
+
+    .contact-notice {
+        padding: 45px 20px;
+    }
+
+    .contact-notice h2 {
+        font-size: 23px;
+    }
+}
+
+
 
 
 
