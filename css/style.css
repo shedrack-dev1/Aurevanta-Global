@@ -1469,6 +1469,100 @@ p {
     }
 }
 
+/* REFINED OUR PURPOSE SECTION */
+
+.home-mission {
+    position: relative;
+    overflow: hidden;
+    padding: 110px 8%;
+    background: linear-gradient(
+        135deg,
+        #142D4E 0%,
+        #1C3B60 55%,
+        #10243E 100%
+    );
+    text-align: center;
+}
+
+.home-mission::before {
+    content: "";
+    position: absolute;
+    width: 280px;
+    height: 280px;
+    border: 1px solid rgba(201, 169, 110, 0.25);
+    border-radius: 50%;
+    top: -140px;
+    right: -70px;
+}
+
+.home-mission::after {
+    content: "";
+    position: absolute;
+    width: 220px;
+    height: 220px;
+    border: 1px solid rgba(201, 169, 110, 0.20);
+    border-radius: 50%;
+    bottom: -120px;
+    left: -60px;
+}
+
+.home-mission .section-label {
+    color: #C9A96E;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.home-mission h2 {
+    max-width: 850px;
+    margin: 22px auto;
+    color: #ffffff;
+    font-size: clamp(32px, 5vw, 48px);
+    line-height: 1.2;
+}
+
+.home-mission p {
+    max-width: 750px;
+    margin: 0 auto 35px;
+    color: rgba(255, 255, 255, 0.88);
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.home-mission .mission-button {
+    display: inline-block;
+    position: relative;
+    z-index: 1;
+    padding: 15px 30px;
+    border: 1px solid #C9A96E;
+    border-radius: 5px;
+    background: #C9A96E;
+    color: #142D4E;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.home-mission .mission-button:hover {
+    background: transparent;
+    color: #C9A96E;
+}
+
+@media (max-width: 600px) {
+    .home-mission {
+        padding: 80px 7%;
+    }
+
+    .home-mission h2 {
+        font-size: 34px;
+    }
+
+    .home-mission p {
+        font-size: 15px;
+    }
+}
+
+
 
 
 
