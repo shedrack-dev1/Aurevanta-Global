@@ -8,7 +8,7 @@
 
     <title>Strategic Plan 2027–2030 | Aurevanta Global</title>
 
-    <link rel="stylesheet" href="css/style.css?v=18">
+    <link rel="stylesheet" href="css/style.css?v=19">
 </head>
 
 <body>
@@ -317,6 +317,32 @@
 
         </div>
     </footer>
+    
+    <script>
+        const revealElements = document.querySelectorAll(
+            '.strategic-introduction, .strategic-card, .strategic-year, .strategic-impact-grid > div, .strategic-closing'
+        );
+
+        revealElements.forEach((element) => {
+            element.classList.add('strategic-reveal');
+        });
+
+        const revealObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, {
+            threshold: 0.12
+        });
+
+        revealElements.forEach((element) => {
+            revealObserver.observe(element);
+        });
+    </script>
+
 
 </body>
 </html>
