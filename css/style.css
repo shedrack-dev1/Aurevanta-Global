@@ -1196,6 +1196,116 @@ p {
     max-width: 850px;
 }
 
+/* =================================
+   PREMIUM OPPORTUNITY SHOWCASE
+================================= */
+
+.opportunities-heading {
+    max-width: 800px;
+    margin: 0 auto 50px;
+    text-align: center;
+}
+
+.opportunities-heading .section-label {
+    color: #a27b3e;
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-size: 12px;
+}
+
+.opportunities-heading h2 {
+    margin: 18px 0;
+    color: var(--navy);
+    font-size: clamp(30px, 4vw, 42px);
+    line-height: 1.25;
+}
+
+.opportunities-heading p {
+    color: var(--charcoal);
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.home-opportunities {
+    padding: 95px 8%;
+    background: var(--ivory);
+}
+
+.home-opportunity-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+}
+
+.home-opportunity-card {
+    overflow: hidden;
+    padding: 0;
+    background: var(--white);
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(20, 45, 78, 0.09);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.home-opportunity-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 35px rgba(20, 45, 78, 0.14);
+}
+
+.home-opportunity-card img {
+    display: block;
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+}
+
+.opportunity-card-content {
+    padding: 28px;
+}
+
+.opportunity-card-content span {
+    color: #a27b3e;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.opportunity-card-content h3 {
+    margin: 12px 0;
+    color: var(--navy);
+    font-size: 25px;
+}
+
+.opportunity-card-content p {
+    color: var(--charcoal);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+
+/* MOBILE CARD LAYOUT */
+
+@media (max-width: 768px) {
+
+    .home-opportunities {
+        padding: 65px 7%;
+    }
+
+    .home-opportunity-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .home-opportunity-card img {
+        height: 230px;
+    }
+
+    .opportunities-heading {
+        margin-bottom: 35px;
+    }
+
+}
+
+
 
 
 
