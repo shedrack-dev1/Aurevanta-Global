@@ -2863,6 +2863,106 @@ html {
     }
 }
 
+/* =====================================
+   AUREVANTA — REFINED INSTITUTIONAL LOGO
+===================================== */
+
+.site-header .header-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+.site-header .logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    text-decoration: none;
+    line-height: 1;
+    padding: 8px 0;
+}
+
+.site-header .logo-main {
+    display: block;
+    color: #F7F5EF;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 42px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    line-height: 1.05;
+    white-space: nowrap;
+}
+
+.site-header .logo-global {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    width: 100%;
+    margin-top: 10px;
+    color: #C9A96E;
+}
+
+.site-header .logo-global-text {
+    display: inline-block;
+    color: #C9A96E;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 7px;
+    line-height: 1;
+    white-space: nowrap;
+}
+
+.site-header .logo-line {
+    display: block;
+    flex: 1 1 35px;
+    width: 35px;
+    min-width: 25px;
+    height: 1px;
+    background: #C9A96E;
+}
+
+/* REMOVE THE OLD TAGLINE */
+
+.site-header .logo-tagline {
+    display: none;
+}
+
+/* MOBILE LOGO */
+
+@media (max-width: 768px) {
+    .site-header .logo-main {
+        font-size: 35px;
+        letter-spacing: 2px;
+    }
+
+    .site-header .logo-global {
+        gap: 10px;
+        margin-top: 9px;
+    }
+
+    .site-header .logo-global-text {
+        font-size: 12px;
+        letter-spacing: 6px;
+    }
+
+    .site-header .logo-line {
+        min-width: 28px;
+    }
+}
+
+@media (max-width: 380px) {
+    .site-header .logo-main {
+        font-size: 30px;
+    }
+}
+
+
 
 
 
