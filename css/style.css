@@ -2407,6 +2407,372 @@ p {
     color: #FFFFFF;
 }
 
+/* =========================================
+   AUREVANTA GLOBAL — STRATEGIC PLAN
+   2027–2030 DESIGN
+========================================= */
+
+.strategic-container {
+    width: min(1120px, 90%);
+    margin: 0 auto;
+}
+
+.strategic-hero {
+    min-height: 85vh;
+    padding: 150px 8% 100px;
+    background: linear-gradient(120deg, #142D4E, #203F63);
+    color: #F7F5EF;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.strategic-hero-content {
+    max-width: 780px;
+    animation: strategicFadeUp 1s ease both;
+}
+
+.strategic-eyebrow,
+.strategic-label {
+    display: inline-block;
+    color: #C9A96E;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    margin-bottom: 22px;
+}
+
+.strategic-hero h1 {
+    font-size: clamp(42px, 7vw, 76px);
+    line-height: 1.08;
+    margin: 0 0 25px;
+    color: #F7F5EF;
+}
+
+.strategic-hero h1 span,
+.strategic-closing h2 span {
+    color: #C9A96E;
+}
+
+.strategic-hero p {
+    max-width: 600px;
+    color: #E4E8ED;
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.strategic-button {
+    display: inline-block;
+    padding: 15px 30px;
+    background: #C9A96E;
+    color: #142D4E;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 4px;
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.strategic-button:hover {
+    background: #E0C48E;
+    transform: translateY(-3px);
+}
+
+.strategic-scroll {
+    position: absolute;
+    bottom: 35px;
+    left: 8%;
+    color: #E4E8ED;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.strategic-scroll span {
+    color: #C9A96E;
+    margin-left: 10px;
+    font-size: 18px;
+}
+
+.strategic-introduction,
+.strategic-priorities,
+.strategic-roadmap,
+.strategic-impact,
+.strategic-closing {
+    padding: 105px 0;
+}
+
+.strategic-introduction {
+    background: #F7F5EF;
+    text-align: center;
+}
+
+.strategic-introduction .strategic-container {
+    max-width: 850px;
+}
+
+.strategic-introduction h2,
+.strategic-priorities h2,
+.strategic-roadmap h2,
+.strategic-impact h2,
+.strategic-closing h2 {
+    color: #142D4E;
+    font-size: clamp(30px, 4vw, 44px);
+    line-height: 1.2;
+    margin: 0 0 25px;
+}
+
+.strategic-introduction h2 span {
+    color: #B28D4F;
+}
+
+.strategic-introduction p,
+.strategic-impact > .strategic-container > p,
+.strategic-closing p {
+    color: #536171;
+    font-size: 16px;
+    line-height: 1.9;
+    margin: 15px auto;
+}
+
+.strategic-priorities {
+    background: #FFFFFF;
+}
+
+.strategic-section-intro {
+    color: #657181;
+    line-height: 1.8;
+    margin-bottom: 45px;
+}
+
+.strategic-priority-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    margin-top: 45px;
+}
+
+.strategic-card {
+    padding: 35px;
+    background: #F7F5EF;
+    border: 1px solid #E8E3D8;
+    border-radius: 8px;
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.strategic-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(20, 45, 78, 0.09);
+}
+
+.strategic-card > span {
+    color: #B28D4F;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.strategic-card h3,
+.strategic-year h3,
+.strategic-impact-grid h3 {
+    color: #142D4E;
+    font-size: 20px;
+    margin: 18px 0 12px;
+}
+
+.strategic-card p,
+.strategic-year p,
+.strategic-impact-grid p {
+    color: #5E6A78;
+    line-height: 1.8;
+    margin: 0;
+}
+
+.strategic-roadmap {
+    background: #F7F5EF;
+}
+
+.strategic-timeline {
+    margin-top: 50px;
+    border-left: 2px solid #C9A96E;
+    padding-left: 35px;
+}
+
+.strategic-year {
+    position: relative;
+    display: grid;
+    grid-template-columns: 110px 1fr;
+    gap: 25px;
+    padding: 0 0 55px;
+}
+
+.strategic-year:last-child {
+    padding-bottom: 0;
+}
+
+.strategic-year::before {
+    content: "";
+    position: absolute;
+    left: -43px;
+    top: 5px;
+    width: 14px;
+    height: 14px;
+    background: #C9A96E;
+    border: 4px solid #F7F5EF;
+    border-radius: 50%;
+}
+
+.strategic-year-number {
+    color: #B28D4F;
+    font-size: 28px;
+    font-weight: 800;
+}
+
+.strategic-year h3 {
+    margin-top: 0;
+}
+
+.strategic-impact {
+    background: #FFFFFF;
+}
+
+.strategic-impact-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    margin-top: 45px;
+}
+
+.strategic-impact-grid > div {
+    padding: 28px;
+    border-left: 3px solid #C9A96E;
+    background: #F7F5EF;
+}
+
+.strategic-impact-grid h3 {
+    margin-top: 0;
+}
+
+.strategic-closing {
+    text-align: center;
+    background: #142D4E;
+}
+
+.strategic-closing h2 {
+    color: #F7F5EF;
+}
+
+.strategic-closing p {
+    max-width: 700px;
+    color: #E0E5EB;
+    margin-bottom: 30px;
+}
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+/* SCROLL REVEAL ANIMATIONS */
+
+.strategic-reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.strategic-reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@keyframes strategicFadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+    .strategic-hero {
+        min-height: 75vh;
+        padding: 120px 6% 100px;
+    }
+
+    .strategic-hero p {
+        font-size: 16px;
+    }
+
+    .strategic-introduction,
+    .strategic-priorities,
+    .strategic-roadmap,
+    .strategic-impact,
+    .strategic-closing {
+        padding: 75px 0;
+    }
+
+    .strategic-priority-grid,
+    .strategic-impact-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .strategic-card {
+        padding: 27px;
+    }
+
+    .strategic-year {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .strategic-timeline {
+        padding-left: 25px;
+    }
+
+    .strategic-year::before {
+        left: -33px;
+    }
+
+    .strategic-scroll {
+        left: 6%;
+    }
+}
+
+/* ACCESSIBILITY: REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+
+    .strategic-reveal {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+
 
 
 
