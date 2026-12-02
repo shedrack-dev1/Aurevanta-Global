@@ -1607,6 +1607,45 @@ p {
     }
 }
 
+/* REFINED AUREVANTA GLOBAL FOOTER */
+
+.site-footer {
+    background: #142D4E;
+    color: #ffffff;
+    padding: 55px 8% 25px;
+    text-align: center;
+    border-top: 3px solid #C9A96E;
+}
+
+.site-footer p {
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 8px 0;
+}
+
+.site-footer p:first-child {
+    font-weight: 600;
+    letter-spacing: 0.3px;
+}
+
+.site-footer p:last-child {
+    color: #C9A96E;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+@media (max-width: 600px) {
+    .site-footer {
+        padding: 40px 6% 22px;
+    }
+
+    .site-footer p {
+        font-size: 13px;
+    }
+}
+
+
 
 
 
