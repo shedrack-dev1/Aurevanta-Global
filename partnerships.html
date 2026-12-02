@@ -1,1 +1,478 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Partnerships & Funding | Aurevanta Global</title>
+    <link rel="stylesheet" href="css/style.css?v=20">
+
+    <style>
+        .partnership-hero {
+            background: linear-gradient(135deg, #142D4E, #203F64);
+            color: #F7F5EF;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .partnership-hero h1 {
+            color: #F7F5EF !important;
+            font-family: Georgia, serif;
+            font-size: clamp(36px, 6vw, 58px);
+            margin-bottom: 18px;
+        }
+
+        .partnership-hero p {
+            max-width: 780px;
+            margin: auto;
+            color: #F7F5EF;
+            font-size: 18px;
+            line-height: 1.8;
+        }
+
+        .partnership-section {
+            padding: 75px 20px;
+        }
+
+        .partnership-section.alt {
+            background: #F7F5EF;
+        }
+
+        .partnership-container {
+            max-width: 1120px;
+            margin: auto;
+        }
+
+        .partnership-heading {
+            text-align: center;
+            margin-bottom: 42px;
+        }
+
+        .partnership-heading h2 {
+            color: #142D4E;
+            font-family: Georgia, serif;
+            font-size: clamp(28px, 4vw, 39px);
+        }
+
+        .partnership-heading p {
+            max-width: 780px;
+            margin: 15px auto 0;
+            color: #596575;
+            line-height: 1.8;
+        }
+
+        .partnership-gold-line {
+            width: 65px;
+            height: 3px;
+            background: #C9A96E;
+            margin: 18px auto;
+        }
+
+        .partnership-intro {
+            max-width: 880px;
+            margin: auto;
+            text-align: center;
+            color: #596575;
+            line-height: 1.9;
+        }
+
+        .partner-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 24px;
+        }
+
+        .partner-card {
+            background: #FFFFFF;
+            padding: 30px;
+            border: 1px solid #E8E5DD;
+            border-radius: 9px;
+            box-shadow: 0 8px 24px rgba(20, 45, 78, 0.05);
+        }
+
+        .partner-card h3 {
+            font-family: Georgia, serif;
+            font-size: 22px;
+            color: #142D4E;
+            margin-bottom: 14px;
+        }
+
+        .partner-card p {
+            color: #596575;
+            line-height: 1.8;
+            font-size: 15px;
+        }
+
+        .funding-list {
+            max-width: 850px;
+            margin: auto;
+        }
+
+        .funding-item {
+            padding: 23px 25px;
+            margin-bottom: 18px;
+            background: #FFFFFF;
+            border-left: 4px solid #C9A96E;
+            border-radius: 5px;
+        }
+
+        .funding-item h3 {
+            color: #142D4E;
+            font-family: Georgia, serif;
+            font-size: 21px;
+            margin-bottom: 9px;
+        }
+
+        .funding-item p {
+            color: #596575;
+            line-height: 1.8;
+        }
+
+        .partnership-steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 22px;
+        }
+
+        .partnership-step {
+            padding: 27px;
+            background: #FFFFFF;
+            border: 1px solid #E8E5DD;
+            border-radius: 8px;
+        }
+
+        .step-number {
+            color: #B08A4A;
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 1.5px;
+        }
+
+        .partnership-step h3 {
+            color: #142D4E;
+            font-family: Georgia, serif;
+            margin: 13px 0;
+            font-size: 21px;
+        }
+
+        .partnership-step p {
+            color: #596575;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        .partnership-notice {
+            background: #F7F5EF;
+            border-left: 4px solid #C9A96E;
+            padding: 24px;
+            margin-top: 35px;
+            color: #465365;
+            line-height: 1.8;
+        }
+
+        .partnership-cta {
+            background: #142D4E;
+            text-align: center;
+            color: #F7F5EF;
+            padding: 75px 20px;
+        }
+
+        .partnership-cta h2 {
+            color: #F7F5EF;
+            font-family: Georgia, serif;
+            font-size: 35px;
+            margin-bottom: 18px;
+        }
+
+        .partnership-cta p {
+            max-width: 760px;
+            margin: auto;
+            color: #E8E5DD;
+            line-height: 1.9;
+        }
+
+        .partnership-cta a {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 13px 28px;
+            background: #C9A96E;
+            color: #142D4E;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 4px;
+        }
+
+        @media (max-width: 600px) {
+            .partnership-hero {
+                padding: 75px 20px;
+            }
+
+            .partnership-section {
+                padding: 55px 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="site-header">
+    <div class="container">
+        <a href="index.html" class="logo">
+            <span class="logo-main">AUREVANTA</span>
+            <span class="logo-global">
+                <span class="logo-line"></span>
+                <span class="logo-global-text">GLOBAL</span>
+                <span class="logo-line"></span>
+            </span>
+        </a>
+
+        <nav class="main-navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="strategic-plan.html">Our Strategic Plan</a>
+            <a href="governance.html">Governance & Leadership</a>
+            <a href="programmes.html">Our Programmes</a>
+            <a href="partnerships.html">Partnerships & Funding</a>
+            <a href="grants.html">Grant Opportunities</a>
+            <a href="how-it-works.html">How It Works</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+
+    <section class="partnership-hero">
+        <h1>Partnerships & Funding</h1>
+        <p>
+            Building Strategic Relationships.
+            Mobilising Resources. Expanding Global Opportunities.
+        </p>
+    </section>
+
+    <section class="partnership-section">
+        <div class="partnership-container">
+            <div class="partnership-heading">
+                <h2>Our Funding Vision</h2>
+                <div class="partnership-gold-line"></div>
+            </div>
+
+            <p class="partnership-intro">
+                Aurevanta Global is developing a long-term funding
+                and partnership strategy designed to support its
+                proposed programmes and institutional development.
+                We intend to engage foundations, philanthropic
+                institutions, corporations and development partners
+                whose priorities align with expanding access to
+                education, enterprise, innovation and community
+                development.
+            </p>
+        </div>
+    </section>
+
+    <section class="partnership-section alt">
+        <div class="partnership-container">
+            <div class="partnership-heading">
+                <h2>Our Partnership Priorities</h2>
+                <div class="partnership-gold-line"></div>
+                <p>
+                    We are interested in building relationships
+                    based on shared objectives, responsible
+                    collaboration and measurable social value.
+                </p>
+            </div>
+
+            <div class="partner-grid">
+                <div class="partner-card">
+                    <h3>International Foundations</h3>
+                    <p>
+                        Engagement with philanthropic foundations
+                        and grant-making institutions interested
+                        in education, opportunity, economic
+                        participation and social development.
+                    </p>
+                </div>
+
+                <div class="partner-card">
+                    <h3>Corporate Partners</h3>
+                    <p>
+                        Potential collaboration with businesses
+                        seeking to contribute resources, expertise,
+                        technology and responsible corporate
+                        social investment.
+                    </p>
+                </div>
+
+                <div class="partner-card">
+                    <h3>Development Institutions</h3>
+                    <p>
+                        Exploring relationships with relevant
+                        development organisations and institutions
+                        working to advance inclusive and sustainable
+                        development.
+                    </p>
+                </div>
+
+                <div class="partner-card">
+                    <h3>Academic & Research Institutions</h3>
+                    <p>
+                        Building opportunities for knowledge
+                        exchange, educational collaboration,
+                        research and skills development.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="partnership-section">
+        <div class="partnership-container">
+            <div class="partnership-heading">
+                <h2>Funding Priorities</h2>
+                <div class="partnership-gold-line"></div>
+                <p>
+                    Our funding strategy considers two distinct
+                    areas of institutional need.
+                </p>
+            </div>
+
+            <div class="funding-list">
+                <div class="funding-item">
+                    <h3>Institutional Development Funding</h3>
+                    <p>
+                        Resources to support the establishment and
+                        responsible operation of the organisation,
+                        including governance, legal compliance,
+                        programme design, technology, administration
+                        and organisational capacity.
+                    </p>
+                </div>
+
+                <div class="funding-item">
+                    <h3>Programme Funding</h3>
+                    <p>
+                        Restricted or designated resources intended
+                        to support approved initiatives within
+                        education, entrepreneurship, innovation
+                        and community development, subject to
+                        funding agreements and applicable rules.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="partnership-section alt">
+        <div class="partnership-container">
+            <div class="partnership-heading">
+                <h2>Our Partnership Approach</h2>
+                <div class="partnership-gold-line"></div>
+                <p>
+                    We intend to approach partnerships through
+                    a structured process that supports clarity,
+                    accountability and mutual understanding.
+                </p>
+            </div>
+
+            <div class="partnership-steps">
+                <div class="partnership-step">
+                    <span class="step-number">STEP 01</span>
+                    <h3>Identify Alignment</h3>
+                    <p>
+                        Identify potential partners whose
+                        objectives and funding priorities
+                        align with our proposed areas of work.
+                    </p>
+                </div>
+
+                <div class="partnership-step">
+                    <span class="step-number">STEP 02</span>
+                    <h3>Establish Dialogue</h3>
+                    <p>
+                        Introduce the organisation's vision,
+                        development priorities and potential
+                        areas of collaboration.
+                    </p>
+                </div>
+
+                <div class="partnership-step">
+                    <span class="step-number">STEP 03</span>
+                    <h3>Develop Proposals</h3>
+                    <p>
+                        Prepare appropriate proposals,
+                        budgets and supporting documentation
+                        based on partner requirements.
+                    </p>
+                </div>
+
+                <div class="partnership-step">
+                    <span class="step-number">STEP 04</span>
+                    <h3>Accountability</h3>
+                    <p>
+                        Establish appropriate agreements,
+                        reporting responsibilities and
+                        oversight arrangements before
+                        implementing funded activities.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="partnership-section">
+        <div class="partnership-container">
+            <div class="partnership-heading">
+                <h2>Transparency & Responsible Stewardship</h2>
+                <div class="partnership-gold-line"></div>
+            </div>
+
+            <p class="partnership-intro">
+                Responsible funding requires clear governance,
+                documented agreements, appropriate financial
+                controls and transparent reporting. Aurevanta
+                Global intends to establish the necessary
+                institutional policies and oversight systems
+                before receiving or administering programme
+                funds. Resources designated for beneficiaries
+                will be distinguished from funds intended
+                for organisational operations.
+            </p>
+
+            <div class="partnership-notice">
+                <strong>Current organisational status:</strong>
+                Aurevanta Global is in its planning and development
+                phase. This page describes intended funding
+                priorities and partnership opportunities. It
+                does not represent secured funding, confirmed
+                institutional partnerships, legal registration
+                or current authority to award grants. Formal
+                funding proposals and agreements will be pursued
+                subject to the organisation's legal and operational
+                readiness.
+            </div>
+        </div>
+    </section>
+
+    <section class="partnership-cta">
+        <h2>Let's Explore Shared Opportunities</h2>
+        <p>
+            We welcome preliminary conversations with foundations,
+            institutions, corporations and organisations interested
+            in exploring potential collaboration with Aurevanta Global.
+        </p>
+        <a href="contact.html">Contact Aurevanta Global</a>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <div class="container">
+        <p>&copy; 2026 Aurevanta Global. All Rights Reserved.</p>
+        <p>Opportunity, Made Accessible.</p>
+    </div>
+</footer>
+
+</body>
+</html>
+
