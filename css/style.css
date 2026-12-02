@@ -3133,6 +3133,13 @@ html {
 
 }
 
+/* Governance page hero heading correction */
+.governance-hero h1 {
+    color: #F7F5EF !important;
+}
+
+
+
 
 
 
